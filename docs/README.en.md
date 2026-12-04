@@ -10,7 +10,7 @@ Search Samsung Galaxy devices by product name or model number, then narrow resul
 
 ## How to use it
 
-1. Download Samsung Firmware Monitor 0.3.13.exe from [Releases](https://github.com/M26Pershing90mm/Samsung-Firmware-Monitor/releases). Compare its SHA-256 with the value below before running it.
+1. Download Samsung.Firmware.Monitor.0.3.13.exe from [Releases](https://github.com/M26Pershing90mm/Samsung-Firmware-Monitor/releases/tag/v0.3.13). Compare its SHA-256 with the value below before running it.
 2. Under **Device search**, enter a name such as S24 or a model number such as SM-S928N, then choose **Search**.
 3. Select the sales region and the result with the **exact model number** of your device.
 4. Choose a matching **CSC** or enter it directly. Devices with the same product name may have different CSCs by region or carrier.
