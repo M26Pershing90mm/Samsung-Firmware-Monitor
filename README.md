@@ -4,11 +4,11 @@ Unofficial Galaxy firmware and security update monitor for Windows. **v0.3.13**
 
 [한국어](#한국어) · [English](#english) · [日本語](#日本語) · [Русский](#русский)
 
-![Samsung Firmware Monitor 0.3.13 프로그램 화면](Samsung%20Firmware%20Monitor%20.png)
-
 ## 한국어
 
 Samsung Firmware Monitor는 Galaxy 기기의 모델 번호와 판매 지역을 검색하고, 선택한 CSC(국가·통신사 코드)의 펌웨어 및 보안 업데이트 정보를 확인하는 Windows 프로그램입니다. 삼성전자 공식 앱이 아니며 펌웨어를 설치하거나 기기를 변경하지 않습니다.
+
+![Samsung Firmware Monitor 한국어 화면](Samsung%20Firmware%20Monitor%20.png)
 
 ### 주요 기능
 
@@ -37,6 +37,8 @@ Samsung Firmware Monitor는 Galaxy 기기의 모델 번호와 판매 지역을 �
 
 Samsung Firmware Monitor is a Windows app for looking up Galaxy firmware and security update information by device model, sales region and CSC (country/carrier code). It is an independent project, not an official Samsung app. It does not flash firmware or modify your device.
 
+![Samsung Firmware Monitor English interface](screenshot-en.png)
+
 ### Features
 
 - Search by device name or model number and choose the correct sales-region model.
@@ -64,6 +66,8 @@ The application's source code is not published. GitHub's automatic Source code Z
 
 Samsung Firmware Monitor は、Galaxy 端末のモデル番号、販売地域、CSC（国・通信事業者コード）からファームウェアとセキュリティ更新情報を確認する Windows アプリです。Samsung の公式アプリではありません。ファームウェアの書き込みや端末の変更は行いません。
 
+![Samsung Firmware Monitor 日本語画面](screenshot-ja.png)
+
 ### 主な機能
 
 - 製品名またはモデル番号で検索し、販売地域に合ったモデルを選択できます。
@@ -90,6 +94,8 @@ Samsung Firmware Monitor は、Galaxy 端末のモデル番号、販売地域、
 ## Русский
 
 Samsung Firmware Monitor — приложение для Windows, которое показывает сведения о прошивках и обновлениях безопасности устройств Galaxy по модели, региону продаж и CSC (коду страны или оператора). Это независимый проект, неофициальное приложение Samsung. Оно не устанавливает прошивки и не изменяет устройство.
+
+![Интерфейс Samsung Firmware Monitor на русском языке](screenshot-ru.png)
 
 ### Возможности
 
