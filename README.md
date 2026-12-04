@@ -25,7 +25,7 @@ Samsung Firmware Monitor는 Galaxy 기기의 모델 번호와 판매 지역을 �
 4. CSC를 고르거나 직접 입력한 다음 **펌웨어 조회**를 누릅니다. 결과에서 빌드, 보안 패치 날짜, 공식 변경 내역을 확인합니다.
 5. 새 버전을 추적하려면 **감시 등록**을 누릅니다. 정확한 모델 번호와 CSC는 기기의 설정에서 확인하세요.
 
-**파일 검증:** Samsung.Firmware.Monitor.0.3.13.exe · 9,172,480 bytes (약 8.74 MB) · SHA-256: `5e18bbbd6d32fcbdcebffa2e6b3f7387956263ef59f94a058bb90d319b3f5fe1`
+**파일 검증:** Samsung.Firmware.Monitor.0.3.13.exe · 9,172,480 bytes · SHA-256: `5e18bbbd6d32fcbdcebffa2e6b3f7387956263ef59f94a058bb90d319b3f5fe1`
 
 [해당 SHA-256의 VirusTotal 검사 결과](https://www.virustotal.com/gui/file/5e18bbbd6d32fcbdcebffa2e6b3f7387956263ef59f94a058bb90d319b3f5fe1/detection)를 확인할 수 있습니다. 탐지 결과만으로 안전성이나 악성 여부가 확정되지는 않습니다. 패치 날짜만으로 특정 취약점의 수정 여부를 판단하지 말고 공식 공지를 함께 확인하세요.
 
@@ -52,7 +52,7 @@ Samsung Firmware Monitor is a Windows app for looking up Galaxy firmware and sec
 4. Choose a CSC or enter it manually and click **Firmware lookup**. Review the builds, patch date and official update history.
 5. Click **Add to watch list** to track future releases for that model and CSC. Check the device settings for your actual model and CSC.
 
-**File verification:** Samsung.Firmware.Monitor.0.3.13.exe · 9,172,480 bytes (about 8.74 MB) · SHA-256: `5e18bbbd6d32fcbdcebffa2e6b3f7387956263ef59f94a058bb90d319b3f5fe1`
+**File verification:** Samsung.Firmware.Monitor.0.3.13.exe · 9,172,480 bytes · SHA-256: `5e18bbbd6d32fcbdcebffa2e6b3f7387956263ef59f94a058bb90d319b3f5fe1`
 
 See the [VirusTotal report for this SHA-256](https://www.virustotal.com/gui/file/5e18bbbd6d32fcbdcebffa2e6b3f7387956263ef59f94a058bb90d319b3f5fe1/detection). Detection counts alone do not establish whether a file is safe or malicious. A patch date alone does not prove that a particular vulnerability is fixed; consult the applicable official notice.
 
@@ -79,7 +79,7 @@ Samsung Firmware Monitor は、Galaxy 端末のモデル番号、販売地域、
 4. CSC を選択するか直接入力して **ファームウェア照会** を押します。ビルド、パッチ日付、公式更新履歴を確認します。
 5. 新しい更新を追跡する場合は監視リストに登録します。
 
-**ファイルの確認:** Samsung.Firmware.Monitor.0.3.13.exe · 9,172,480 bytes（約 8.74 MB）· SHA-256: `5e18bbbd6d32fcbdcebffa2e6b3f7387956263ef59f94a058bb90d319b3f5fe1`
+**ファイルの確認:** Samsung.Firmware.Monitor.0.3.13.exe · 9,172,480 bytes· SHA-256: `5e18bbbd6d32fcbdcebffa2e6b3f7387956263ef59f94a058bb90d319b3f5fe1`
 
 [VirusTotal の検査結果](https://www.virustotal.com/gui/file/5e18bbbd6d32fcbdcebffa2e6b3f7387956263ef59f94a058bb90d319b3f5fe1/detection)も参照できます。検出数だけで安全性や悪性を断定しないでください。パッチ日付だけで特定の脆弱性が修正されたとは判断できません。公式の告知も確認してください。
 
@@ -106,7 +106,7 @@ Samsung Firmware Monitor — приложение для Windows, которое
 4. Выберите CSC или введите его вручную и нажмите **Поиск прошивки**. Изучите сборки, дату патча и официальную историю изменений.
 5. Для отслеживания новых версий добавьте модель и CSC в список наблюдения.
 
-**Проверка файла:** Samsung.Firmware.Monitor.0.3.13.exe · 9 172 480 байт (около 8,74 МБ) · SHA-256: `5e18bbbd6d32fcbdcebffa2e6b3f7387956263ef59f94a058bb90d319b3f5fe1`
+**Проверка файла:** Samsung.Firmware.Monitor.0.3.13.exe · 9 172 480 байт · SHA-256: `5e18bbbd6d32fcbdcebffa2e6b3f7387956263ef59f94a058bb90d319b3f5fe1`
 
 Доступен [отчёт VirusTotal для этого SHA-256](https://www.virustotal.com/gui/file/5e18bbbd6d32fcbdcebffa2e6b3f7387956263ef59f94a058bb90d319b3f5fe1/detection). Одного числа срабатываний недостаточно для вывода о безопасности файла. Дата патча сама по себе не подтверждает исправление конкретной уязвимости: сверяйтесь с официальным бюллетенем.
 
