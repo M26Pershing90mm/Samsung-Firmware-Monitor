@@ -4,6 +4,8 @@
 
 **Version:** 0.3.13 · **Platform:** Windows x64 · **Distribution:** executable and documentation; source code is not published.
 
+![Samsung Firmware Monitor English interface](../screenshot-en.png)
+
 ## Overview
 
 Search Samsung Galaxy devices by product name or model number, then narrow results by sales region. For a selected model and CSC (region or carrier code), the app queries AP/PDA, CSC and CP builds, Android version, release date and security patch date. Official update history, security notices and CVE/SVE links may be available. A model and CSC can be added to a watch list.
@@ -11,7 +13,7 @@ Search Samsung Galaxy devices by product name or model number, then narrow resul
 ## How to use it
 
 1. Download Samsung.Firmware.Monitor.0.3.13.exe from [Releases](https://github.com/M26Pershing90mm/Samsung-Firmware-Monitor/releases/tag/v0.3.13). Compare its SHA-256 with the value below before running it.
-2. Under **Find devices**,  enter a name such as S24 or a model number such as SM-S928N, then choose **Search**.
+2. Under **Find devices**, enter a name such as S24 or a model number such as SM-S928N, then choose **Search**.
 3. Select the sales region and the result with the **exact model number** of your device.
 4. Choose a matching **CSC** or enter it directly. Devices with the same product name may have different CSCs by region or carrier.
 5. Select **Firmware lookup** to see AP/PDA, CSC and CP/modem builds, Android version, release date and security patch date.
