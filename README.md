@@ -50,7 +50,7 @@ Samsung Firmware Monitor is a Windows app for looking up Galaxy firmware and sec
 2. Run the EXE and search for a device name such as S24 or its model number.
 3. Check your device's exact model number and sales region, then select the matching result.
 4. Choose a CSC or enter it manually and click **Firmware lookup**. Review the builds, patch date and official update history.
-5. Click **Add to watch list** to track future releases for that model and CSC. Check the device settings for your actual model and CSC.
+5. Add that model and CSC to the **Watchlist** to track future releases. Check the device settings for your actual model and CSC.
 
 **File verification:** Samsung.Firmware.Monitor.0.3.13.exe · 9,172,480 bytes · SHA-256: `5e18bbbd6d32fcbdcebffa2e6b3f7387956263ef59f94a058bb90d319b3f5fe1`
 
