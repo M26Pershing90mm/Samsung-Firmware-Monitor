@@ -1,5 +1,8 @@
 # Samsung Firmware Monitor
 
+![Samsung Firmware Monitor 0.3.13 프로그램 화면](Samsung%20Firmware%20Monitor%20.png)
+
+
 Unofficial Galaxy firmware and security update monitor for Windows. **v0.3.13 · pre-release**
 
 [한국어](docs/README.ko.md) · [English](docs/README.en.md) · [日本語](docs/README.ja.md) · [Русский](docs/README.ru.md)
