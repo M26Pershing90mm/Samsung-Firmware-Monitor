@@ -11,12 +11,12 @@ Search Samsung Galaxy devices by product name or model number, then narrow resul
 ## How to use it
 
 1. Download Samsung.Firmware.Monitor.0.3.13.exe from [Releases](https://github.com/M26Pershing90mm/Samsung-Firmware-Monitor/releases/tag/v0.3.13). Compare its SHA-256 with the value below before running it.
-2. Under **Device search**, enter a name such as S24 or a model number such as SM-S928N, then choose **Search**.
+2. Under **Find devices**,  enter a name such as S24 or a model number such as SM-S928N, then choose **Search**.
 3. Select the sales region and the result with the **exact model number** of your device.
 4. Choose a matching **CSC** or enter it directly. Devices with the same product name may have different CSCs by region or carrier.
 5. Select **Firmware lookup** to see AP/PDA, CSC and CP/modem builds, Android version, release date and security patch date.
 6. Expand **Official update history** to read version changes. Follow **Official changelog**, **CVE/SVE lookup** or **Samsung security notice** links when available.
-7. Use **Add to watch list** for the selected model and CSC. Manage entries under **Watch list**. The top bar also has **Language**, **Theme** and **Settings** controls.
+7. Add the selected model and CSC to the watchlist. Manage entries under **Watchlist**. The top bar also has **Language**, **Theme** and **Settings** controls.
 
 Check the model and CSC in your device settings if uncertain. A query result may differ from software installed on the device. A patch date alone does not establish that a specific vulnerability has been fixed; consult the applicable official notice and build. This app does not install or flash firmware.
 
