@@ -10,7 +10,7 @@ Galaxy 기기를 이름이나 모델 번호로 검색하고 판매 지역으로 
 
 ## 사용 순서
 
-1. [Releases](https://github.com/M26Pershing90mm/Samsung-Firmware-Monitor/releases)에서 Samsung Firmware Monitor 0.3.13.exe를 내려받습니다. 실행 전에 아래 SHA-256과 비교하세요.
+1. [Releases](https://github.com/M26Pershing90mm/Samsung-Firmware-Monitor/releases/tag/v0.3.13)에서 Samsung.Firmware.Monitor.0.3.13.exe를 내려받습니다. 실행 전에 아래 SHA-256과 비교하세요.
 2. **기기 검색**에 S24 같은 제품명이나 SM-S928N 같은 모델 번호를 입력하고 **검색**을 누릅니다.
 3. **검색 범위**에서 판매 지역을 선택하고, 검색 결과에서 자신의 기기와 정확히 같은 모델 번호를 고릅니다.
 4. **CSC 선택**에서 기기에 맞는 코드를 고르거나 직접 입력합니다. 한국 모델의 후보로 KOO, SKC, KTC, LUC가 표시될 수 있습니다.
