@@ -10,7 +10,7 @@ Samsung Galaxy の製品名またはモデル番号で検索し、販売地域�
 
 ## 操作手順
 
-1. [Releases](https://github.com/M26Pershing90mm/Samsung-Firmware-Monitor/releases) から Samsung Firmware Monitor 0.3.13.exe をダウンロードします。実行前に以下の SHA-256 値と照合してください。
+1. [Releases](https://github.com/M26Pershing90mm/Samsung-Firmware-Monitor/releases/tag/v0.3.13) から Samsung.Firmware.Monitor.0.3.13.exe をダウンロードします。実行前に以下の SHA-256 値と照合してください。
 2. 機種検索に S24 などの製品名、または SM-S928N などのモデル番号を入力して検索します。
 3. 販売地域を選び、自分の端末と**モデル番号が完全に一致する**項目を選択します。
 4. 端末に合う **CSC** を選ぶか、直接入力します。同じ製品名でも地域や通信事業者によって CSC は異なります。
