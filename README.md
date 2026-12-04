@@ -19,13 +19,13 @@ Samsung Firmware Monitor는 Galaxy 기기의 모델 번호와 판매 지역을 �
 
 ### 사용 방법
 
-1. [Releases](https://github.com/M26Pershing90mm/Samsung-Firmware-Monitor/releases)에서 Windows EXE가 게시되면 다운로드하고 아래 SHA-256과 비교합니다.
+1. [Releases](https://github.com/M26Pershing90mm/Samsung-Firmware-Monitor/releases/tag/v0.3.13)에서 Windows EXE를 다운로드하고 아래 SHA-256과 비교합니다.
 2. EXE를 실행하고 검색창에 제품명(예: S24) 또는 모델 번호를 입력합니다.
 3. 실제 기기의 판매 지역과 모델 번호를 확인한 뒤 검색 결과에서 정확한 모델을 선택합니다.
 4. CSC를 고르거나 직접 입력한 다음 **펌웨어 조회**를 누릅니다. 결과에서 빌드, 보안 패치 날짜, 공식 변경 내역을 확인합니다.
 5. 새 버전을 추적하려면 **감시 등록**을 누릅니다. 정확한 모델 번호와 CSC는 기기의 설정에서 확인하세요.
 
-**파일 검증:** Samsung Firmware Monitor 0.3.13.exe · 9,172,480 bytes (약 8.74 MB) · SHA-256: `5e18bbbd6d32fcbdcebffa2e6b3f7387956263ef59f94a058bb90d319b3f5fe1`
+**파일 검증:** Samsung.Firmware.Monitor.0.3.13.exe · 9,172,480 bytes (약 8.74 MB) · SHA-256: `5e18bbbd6d32fcbdcebffa2e6b3f7387956263ef59f94a058bb90d319b3f5fe1`
 
 [해당 SHA-256의 VirusTotal 검사 결과](https://www.virustotal.com/gui/file/5e18bbbd6d32fcbdcebffa2e6b3f7387956263ef59f94a058bb90d319b3f5fe1/detection)를 확인할 수 있습니다. 탐지 결과만으로 안전성이나 악성 여부가 확정되지는 않습니다. 패치 날짜만으로 특정 취약점의 수정 여부를 판단하지 말고 공식 공지를 함께 확인하세요.
 
@@ -46,13 +46,13 @@ Samsung Firmware Monitor is a Windows app for looking up Galaxy firmware and sec
 
 ### How to use
 
-1. When the Windows EXE is published, download it from [Releases](https://github.com/M26Pershing90mm/Samsung-Firmware-Monitor/releases) and verify its SHA-256 against the value below.
+1. Download the Windows EXE from [Releases](https://github.com/M26Pershing90mm/Samsung-Firmware-Monitor/releases/tag/v0.3.13) and verify its SHA-256 against the value below.
 2. Run the EXE and search for a device name such as S24 or its model number.
 3. Check your device's exact model number and sales region, then select the matching result.
 4. Choose a CSC or enter it manually and click **Firmware lookup**. Review the builds, patch date and official update history.
 5. Click **Add to watch list** to track future releases for that model and CSC. Check the device settings for your actual model and CSC.
 
-**File verification:** Samsung Firmware Monitor 0.3.13.exe · 9,172,480 bytes (about 8.74 MB) · SHA-256: `5e18bbbd6d32fcbdcebffa2e6b3f7387956263ef59f94a058bb90d319b3f5fe1`
+**File verification:** Samsung.Firmware.Monitor.0.3.13.exe · 9,172,480 bytes (about 8.74 MB) · SHA-256: `5e18bbbd6d32fcbdcebffa2e6b3f7387956263ef59f94a058bb90d319b3f5fe1`
 
 See the [VirusTotal report for this SHA-256](https://www.virustotal.com/gui/file/5e18bbbd6d32fcbdcebffa2e6b3f7387956263ef59f94a058bb90d319b3f5fe1/detection). Detection counts alone do not establish whether a file is safe or malicious. A patch date alone does not prove that a particular vulnerability is fixed; consult the applicable official notice.
 
@@ -73,13 +73,13 @@ Samsung Firmware Monitor は、Galaxy 端末のモデル番号、販売地域、
 
 ### 使い方
 
-1. Windows 用 EXE が公開されたら [Releases](https://github.com/M26Pershing90mm/Samsung-Firmware-Monitor/releases) からダウンロードし、下記の SHA-256 と照合します。
+1. [Releases](https://github.com/M26Pershing90mm/Samsung-Firmware-Monitor/releases/tag/v0.3.13) から Windows 用 EXE をダウンロードし、下記の SHA-256 と照合します。
 2. EXE を起動し、製品名（例：S24）またはモデル番号で検索します。
 3. 端末の設定でモデル番号と販売地域を確認し、一致するモデルを選びます。
 4. CSC を選択するか直接入力して **ファームウェア照会** を押します。ビルド、パッチ日付、公式更新履歴を確認します。
 5. 新しい更新を追跡する場合は監視リストに登録します。
 
-**ファイルの確認:** Samsung Firmware Monitor 0.3.13.exe · 9,172,480 bytes（約 8.74 MB）· SHA-256: `5e18bbbd6d32fcbdcebffa2e6b3f7387956263ef59f94a058bb90d319b3f5fe1`
+**ファイルの確認:** Samsung.Firmware.Monitor.0.3.13.exe · 9,172,480 bytes（約 8.74 MB）· SHA-256: `5e18bbbd6d32fcbdcebffa2e6b3f7387956263ef59f94a058bb90d319b3f5fe1`
 
 [VirusTotal の検査結果](https://www.virustotal.com/gui/file/5e18bbbd6d32fcbdcebffa2e6b3f7387956263ef59f94a058bb90d319b3f5fe1/detection)も参照できます。検出数だけで安全性や悪性を断定しないでください。パッチ日付だけで特定の脆弱性が修正されたとは判断できません。公式の告知も確認してください。
 
@@ -100,13 +100,13 @@ Samsung Firmware Monitor — приложение для Windows, которое
 
 ### Как пользоваться
 
-1. После публикации EXE для Windows скачайте его в разделе [Releases](https://github.com/M26Pershing90mm/Samsung-Firmware-Monitor/releases) и сравните SHA-256 с указанным ниже.
+1. Скачайте EXE для Windows в разделе [Releases](https://github.com/M26Pershing90mm/Samsung-Firmware-Monitor/releases/tag/v0.3.13) и сравните SHA-256 с указанным ниже.
 2. Запустите EXE и найдите устройство по названию (например, S24) или номеру модели.
 3. Сверьте номер модели и регион продаж в настройках устройства, затем выберите подходящий вариант в результатах.
 4. Выберите CSC или введите его вручную и нажмите **Поиск прошивки**. Изучите сборки, дату патча и официальную историю изменений.
 5. Для отслеживания новых версий добавьте модель и CSC в список наблюдения.
 
-**Проверка файла:** Samsung Firmware Monitor 0.3.13.exe · 9 172 480 байт (около 8,74 МБ) · SHA-256: `5e18bbbd6d32fcbdcebffa2e6b3f7387956263ef59f94a058bb90d319b3f5fe1`
+**Проверка файла:** Samsung.Firmware.Monitor.0.3.13.exe · 9 172 480 байт (около 8,74 МБ) · SHA-256: `5e18bbbd6d32fcbdcebffa2e6b3f7387956263ef59f94a058bb90d319b3f5fe1`
 
 Доступен [отчёт VirusTotal для этого SHA-256](https://www.virustotal.com/gui/file/5e18bbbd6d32fcbdcebffa2e6b3f7387956263ef59f94a058bb90d319b3f5fe1/detection). Одного числа срабатываний недостаточно для вывода о безопасности файла. Дата патча сама по себе не подтверждает исправление конкретной уязвимости: сверяйтесь с официальным бюллетенем.
 
