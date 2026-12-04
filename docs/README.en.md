@@ -2,7 +2,7 @@
 
 [한국어](README.ko.md) · [日本語](README.ja.md) · [Русский](README.ru.md) · [Home](../README.md)
 
-**Version:** 0.3.13 (unofficial pre-release) · **Platform:** Windows x64 · **Distribution:** executable and documentation; source code is not published.
+**Version:** 0.3.13 · **Platform:** Windows x64 · **Distribution:** executable and documentation; source code is not published.
 
 ## Overview
 
